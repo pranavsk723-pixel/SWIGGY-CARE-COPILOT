@@ -1,3 +1,7 @@
+# Part-A:
+
+# 
+
 # EDA findings
 
 ## (a) Five-number summaries

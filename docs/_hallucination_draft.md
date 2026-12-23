@@ -15,7 +15,3 @@
 | What is the capital of Australia? | - | 0.0207 | No policy found for this question. |
 | Recommend a good laptop under 60000 rupees | - | 0.1381 | No policy found for this question. |
 | How do I invest in mutual funds? | - | 0.0462 | No policy found for this question. |
-
-MIN_SCORE = 0.2072: just above the highest out-of-scope score (0.1381). Correct: 10/12. Refused out of scope: 3/3. In-scope wrongly refused: 0.
-
-TODO: note that the threshold was chosen on these same questions; 6-10 lines on RAG vs fine-tuning.

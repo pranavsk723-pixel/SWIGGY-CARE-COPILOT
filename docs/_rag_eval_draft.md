@@ -18,5 +18,3 @@
 | The app freezes whenever I open the cart | P10 | P10 (ok) | F012 (ok) | P10 (ok) |
 | Do Gold members pay delivery fee on small orders? | P11 | P11 (ok) | F007 (miss) | P11 (ok) |
 | Nobody solved my issue for three days, who do I talk to? | P12 | P03 (miss) | F014 (ok) | P02 (miss) |
-
-TODO: vocabulary gap for each keyword miss; likely reason for each semantic miss.

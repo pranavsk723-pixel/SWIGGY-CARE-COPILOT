@@ -12,5 +12,3 @@
 | 10 | Is Cash on Delivery allowed for a 2500 rupee order? | Cash on Delivery Rules Cash on Delivery is available only for orders up to 2000 INR. Orders above 2000 INR must be paid online. Customers with repeated refused deliveries may lose the cash option. [P06] | search_policy | 142 | yes | turn 7 (0.420), turn 9 (0.230) |
 | 11 | Remind me which order I complained about and what is my name? | Your name is Aarav and your order is ORD000266. [MEMORY] | key_facts | 121 | yes | turn 2 (0.492), turn 3 (0.188) |
 | 12 | What did I ask earlier about changing my number? | In turn 6 you asked: How do I change my registered mobile number? [MEMORY] | recall | 144 | yes | turn 6 (0.555), turn 11 (0.306) |
-
-TODO: rule table, memory component behind turns 3, 11, 12, and single vs multiple agents (6-10 lines).

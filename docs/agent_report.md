@@ -68,8 +68,6 @@ predict\_refund\_risk ORD00026 {'error': 'malformed order ID'}
 
 
 
-
-
 #### Task-4:
 
 
@@ -113,8 +111,6 @@ OK 150 1
 | 11 | Remind me which order I complained about and what is my name? | Your name is Aarav and your order is ORD000266. \[MEMORY] | key\_facts | 121 | yes | turn 2 (0.492), turn 3 (0.188) |
 
 | 12 | What did I ask earlier about changing my number? | In turn 6 you asked: How do I change my registered mobile number? \[MEMORY] | recall | 144 | yes | turn 6 (0.555), turn 11 (0.306) |
-
-
 
 \### Rule table
 
