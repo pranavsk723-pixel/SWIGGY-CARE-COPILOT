@@ -180,7 +180,27 @@ Scripts in the root folder each run one task and print or save its output.
 
 \## Versions used
 
-Python 3.12.10, NumPy 2.5.5, pandas 3.1.2. All third-party packages are pinned in `requirements.txt`.
+numpy==2.5.5
+
+pandas==3.1.2
+
+scikit-learn==1.10.0
+
+joblib==1.6.0
+
+XGBoost==3.5.0
+
+nltk==3.10.4
+
+torch==2.16.0
+
+sentence transformers==6.3.0
+
+Fast API==0.168.4
+
+uvicorn==0.58.0
+
+pydantic==2.14.4
 
 
 
