@@ -38,6 +38,6 @@ for ver, name, model, params in [("v1", v1_name, v1, "defaults"),
 (MODELS / "model_registry.md").write_text("# Model registry\n\n" + md_table(
     ["file", "training data", "type", "hyperparameters", "test ROC AUC", "test F1", "date"], reg) + "\n",
     encoding="utf-8")
-emit("tuning", f"Scoring: {SCORING}. TODO: justify for an imbalanced target.",
+emit("tuning", f"Scoring: {SCORING}.",
      md_table(["model", "combinations", "best_params_", "CV score", "precision", "recall", "F1", "ROC AUC"], rows),
      f"Champion (by CV score, not test score): {champ}. v1 baseline: {v1_name}.")

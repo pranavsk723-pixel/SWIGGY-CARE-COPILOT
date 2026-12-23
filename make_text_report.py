@@ -12,5 +12,4 @@ diff = [[w, stem(w), lem(w, "v")] for w in words if stem(w) != lem(w, "v")]
 emit("text_report",
      md_table(["original", "cleaned"], [[s, " ".join(clean_text(s))] for s in t.ticket_text.head(5)]),
      md_table(["word", "Porter stem", "WordNet lemma (verb)"], diff[:3]),
-     "TODO: you chose stemming; explain why it suits care routing.",
      md_table(["category", "tickets"], t.category.value_counts().items()))

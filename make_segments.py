@@ -12,5 +12,4 @@ df.to_csv(PROC / "orders_model.csv", index=False)
 means = t.groupby("segment")[COLS].mean()
 rows = [[s, int((t.segment == s).sum())] + [round(float(v), 1) for v in means.loc[s]]
         + [round(float(df[df.segment == s].refund_requested.mean() * 100), 2)] for s in means.index]
-emit("segments", f"Chosen K = {K}", md_table(["segment", "customers"] + COLS + ["refund %"], rows),
-     "TODO: give each segment a business name.")
+emit("segments", f"Chosen K = {K}", md_table(["segment", "customers"] + COLS + ["refund %"], rows),)

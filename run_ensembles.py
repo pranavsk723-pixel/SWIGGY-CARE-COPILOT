@@ -13,5 +13,4 @@ for name, m in base_models().items():
     rows.append([name, r["precision"], r["recall"], r["f1"], r["roc_auc"],
                  float(cv.mean()), float(cv.std()), train_auc, train_auc - float(cv.mean())])
 emit("ensembles", md_table(["model", "precision", "recall", "F1", "test AUC", "CV AUC mean",
-                            "CV AUC std", "train AUC", "train-CV gap"], rows),
-     "TODO: for each model, say whether the gap suggests overfitting.")
+                            "CV AUC std", "train AUC", "train-CV gap"], rows))

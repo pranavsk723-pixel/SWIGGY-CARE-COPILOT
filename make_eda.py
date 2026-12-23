@@ -14,7 +14,7 @@ corr = df.select_dtypes("number").corr()["refund_requested"].drop("refund_reques
 corr = corr.sort_values(key=abs, ascending=False)
 parts = ["# EDA findings", "## (a) Five-number summaries",
          md_table(["column", "min", "Q1", "median", "Q3", "max", "skew"], five),
-         f"Most skewed: {max(five, key=lambda r: abs(r[6]))[0]}. TODO: one-sentence reason.",
+         f"Most skewed: {max(five, key=lambda r: abs(r[6]))[0]}.",
          "## (b) IQR outliers", md_table(["column", "lower", "upper", "count"], outliers),
          "## (c) Correlation with refund_requested",
          md_table(["column", "correlation"], [[i, float(v)] for i, v in corr.items()]), "## (d) Refund rates"]
