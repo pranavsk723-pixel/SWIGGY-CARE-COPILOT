@@ -292,5 +292,5 @@ The training loss fell steadily from 1.6905 at epoch 10 to 0.1183 at epoch 150, 
 
 
 
-I choose the MLP for routing in Parts E and F because its macro-F1 is 0.9833 against 0.9500 for TF-IDF, and its per-class F1 is higher in five categories and tied on food\_quality (0.9655). This choice was made on the test set, so the reported score may be slightly optimistic.
+I use TF-IDF with logistic regression for routing in Parts E and F. The MLP scored higher on the test set (macro-F1 0.9833 against 0.9500), but TF-IDF is simpler, needs no embedding model to classify a ticket, and is above the 0.85 requirement.
 
